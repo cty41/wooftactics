@@ -33,7 +33,7 @@ Agent 工作流改进的 P2 拆分试点（OKF 同步链与门禁日志分诊）
 
 `.agents/plans/` 只保存仍需执行且 decision-complete 的计划。实现完成并验证后，长期规则回写 docs，未实施项进入已知缺口或经批准的新计划，completed plan 随后删除并由 Git 保留历史。
 
-通用 Agent 技能（`brainstorming`、`make-dev-plan`、`plan-mode-plan-writer`、`project-doc-organization` 等）由用户级全局安装 `~/.agents/skills`（`cty41/skills`）提供；本仓库 `.agents/skills/` 只保留项目专属技能与两个特化技能（`knowledge-maintenance` 使用完整 `Tools/okf`、`manual-qa-handoff` 被 `Tools/agent-policy` 硬引用），契约见根 `AGENTS.md`。Git / workspace 默认是当前 workspace checkout、不另开 worktree，步骤见 `tactics-git-workspace`。
+通用 Agent 技能（`brainstorming`、`plan-plain`、`make-dev-plan`、`plan-mode-plan-writer`、`project-doc-organization` 等）由用户级全局安装 `~/.agents/skills`（`cty41/jarvis`）提供；本仓库 `.agents/skills/` 只保留项目专属技能与一个特化技能（`manual-qa-handoff` 被 `Tools/agent-policy` 硬引用），`knowledge-maintenance` 用全局通用版加 `.agents/rules/knowledge-maintenance.md` overlay，契约见根 `AGENTS.md`。Git / workspace 默认是当前 workspace checkout、不另开 worktree，步骤见 `tactics-git-workspace`。
 
 `.agents/knowledge/` 负责跨系统摘要、关系和导航，不复制完整设计或已完成计划。代码、Godot Resource 和测试仍是当前行为的最终事实源。
 

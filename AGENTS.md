@@ -24,7 +24,7 @@
 - `.agents/rules/agent-worktree.md`：默认当前 workspace checkout；细节见 `tactics-git-workspace`。
 - `.agents/rules/agent-environment.md`：长任务防 Modern Standby 休眠（电源请求 keep-awake）。
 - `.agents/rules/code-documentation.md`：代码注释与系统规则说明。
-- `.agents/rules/knowledge-maintenance.md`：OKF 查询、写回、替代和校验。
+- `.agents/rules/knowledge-maintenance.md`：OKF 查询、写回、替代和校验；bundle 权威顺序、Profile 0.1 frontmatter 契约、`Tools/okf` 命令与禁止事项以它为准，通用方法见全局 `knowledge-maintenance` 技能。
 - `.agents/rules/godot-migration.md`：退役完成前的历史迁移与来源审计边界。
 - `.agents/rules/subagent-handback.md`：子代理拆分判据、四段回执契约与主循环核验义务。
 - `REVIEW.md`：非纯文档改动按该试行契约开工对齐，并在收口前评审；代理评审不能代替人工验收。
@@ -35,10 +35,10 @@ Unity-only rules、skills、MCP 和工具的退役证据保存在 `Tools/migrati
 
 ## 共享 Agent 技能
 
-通用技能（`grill-me`、`grilling`、`brainstorming`、`eli5`、`make-dev-plan`、`plan-mode-plan-writer`、`project-doc-organization`、`skill-writing`）来自公共仓 `cty41/skills`（[github.com/cty41/skills](https://github.com/cty41/skills)，MIT），经其 `scripts/install-user.ps1` 全局安装到 `~/.agents/skills`（Windows junction / macOS-Linux symlink）。本机已安装；更新 = `git -C <skills-checkout> pull` + 重跑安装脚本。任何读取用户级技能根的工具（DSH、Codex、OpenCode、Claude）在所有项目中都能看到这些技能。
+通用技能（`grill-me`、`grilling`、`brainstorming`、`eli5`、`knowledge-maintenance`、`make-dev-plan`、`plan-mode-plan-writer`、`project-doc-organization`、`skill-writing`）来自公共仓 `cty41/jarvis`（[github.com/cty41/jarvis](https://github.com/cty41/jarvis)，MIT），经其 `scripts/install-user.ps1` 全局安装到 `~/.agents/skills`（Windows junction / macOS-Linux symlink）。本机已安装；更新 = `git -C <skills-checkout> pull` + 重跑安装脚本。任何读取用户级技能根的工具（DSH、Codex、OpenCode、Claude）在所有项目中都能看到这些技能。
 
 - **优先级**：项目本地 `.agents/skills/<技能名>` 覆盖用户级全局安装（DSH 发现顺序为 project-agents 先于 user-agents）。
-- **本地技能边界**：仅项目专属技能（`godot-*`、`gameplay-*`、`artworks-prompt-library`、`pure-run-artwork-pipeline`、`tactics-git-workspace`）与两个有意特化 —— `knowledge-maintenance`（完整 `Tools/okf` 工具链，替代全局 OKF-lite 版）、`manual-qa-handoff`（含 `agents/openai.yaml`，被 `Tools/agent-policy/validate_manual_qa_handoff.py` 硬引用）。
+- **本地技能边界**：仅项目专属技能（`godot-*`、`gameplay-*`、`artworks-prompt-library`、`pure-run-artwork-pipeline`、`tactics-git-workspace`）与一个有意特化 —— `manual-qa-handoff`（含 `agents/openai.yaml`，被 `Tools/agent-policy/validate_manual_qa_handoff.py` 硬引用）。`knowledge-maintenance` 用全局通用版，项目 profile（命令、frontmatter 契约、scope 词汇）以 `.agents/rules/knowledge-maintenance.md` 为准。
 - **约定映射**：`.agents/plans/`、`.agents/docs/`、`.agents/knowledge/` 与共享仓默认一致；OKF 命令以本地 `Tools/okf/` 为准（见 `.agents/rules/knowledge-maintenance.md`），不使用全局 `tools/okf-lite` 的默认路径。
 - **禁止**：不得把通用技能复制回 `.agents/skills/`（避免双源漂移）；删除本地技能前先确认没有 `Tools/*` 门禁或文档硬引用其路径。
 

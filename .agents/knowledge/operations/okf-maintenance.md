@@ -4,17 +4,16 @@ resource: https://github.com/cty41/tactics/tree/main/Tools/okf
 title: OKF Maintenance
 description: 将工作区变更映射到 catalog_scope，并由 Agent 同步受影响知识概念的维护流程。
 tags: [agent, okf, knowledge, automation]
-timestamp: "2026-11-19T11:32:34+08:00"
+timestamp: "2026-12-07T13:21:42+08:00"
 status: active
 catalog_scope: okf-maintenance
 repo_paths:
   - .agents/knowledge/catalog-scopes.yaml
   - .agents/rules/knowledge-maintenance.md
-  - .agents/skills/knowledge-maintenance/SKILL.md
   - Tools/okf/catalog_impact.py
   - Tools/okf/validate_bundle.py
 verified_revision: c56d71ad4ebd
-source_fingerprint: sha256:9526a8dfcbdd26d40523638083e6fa3df3517678b61feda1b0f5a0a43e6fa456
+source_fingerprint: sha256:2a8edfe36f5592b1cc042d15a58cecaeb066fa17cf63a91c713259d4e602e6a4
 ---
 
 # Current State
@@ -23,7 +22,7 @@ source_fingerprint: sha256:9526a8dfcbdd26d40523638083e6fa3df3517678b61feda1b0f5a
 
 同一路径可以合法影响多个 scope，例如根 `AGENTS.md` 同时影响项目架构、Godot Agent 工作流和 OKF 维护约束。同步范围应以“本任务实际造成的路径变化”为准：共享路径产生的直接 scope 必须一并核对，工作区中由其他文件产生的无关 scope 继续排除。
 
-`.agents/skills/project-doc-organization`、`plan-mode-plan-writer`、`make-dev-plan` 已上移全局 `cty41/skills`（`~/.agents/skills`），不再属于本仓库监控路径；本地只保留项目专属技能与 `knowledge-maintenance`（完整 `Tools/okf`）、`manual-qa-handoff`（被 `Tools/agent-policy` 硬引用）两个特化。
+`.agents/skills/project-doc-organization`、`plan-plain`、`plan-mode-plan-writer`、`make-dev-plan` 已上移全局 `cty41/jarvis`（`~/.agents/skills`），不再属于本仓库监控路径；本地只保留项目专属技能与 `manual-qa-handoff`（被 `Tools/agent-policy` 硬引用）一个特化，`knowledge-maintenance` 用全局通用版加 `.agents/rules/knowledge-maintenance.md` overlay。
 
 这一流程由 Agent 规则和本地轻量命令触发，不依赖 Git hook 或远端 CI，也不得仅为刷新 OKF/文档证据主动派发高耗时 GitHub workflow。未映射但位于受监控目录的路径会显示为警告，Agent 必须判断它应加入已有 scope、建立新概念，还是明确保持不受 OKF 管理。
 

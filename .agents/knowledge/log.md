@@ -1,5 +1,10 @@
 # Tactics Knowledge Update Log
 
+## 2026-12-07
+* **Sync**: `project-architecture` 已同步到来源指纹 `sha256:6685c2881c18001859e752360be06d738201e0f4f5c0b83f8262073be8c9a325`。
+* **Sync**: `okf-maintenance` 已同步到来源指纹 `sha256:2a8edfe36f5592b1cc042d15a58cecaeb066fa17cf63a91c713259d4e602e6a4`。
+* **Sync**: `godot-agent-workflow` 已同步到来源指纹 `sha256:6ab25ab922e4230047bc6747c5e626246781ffeabc74ed6a3f6049ad9bcc6dd0`。
+
 ## 2026-11-19
 * **Sync**: `project-architecture` 已同步到来源指纹 `sha256:a90ec2da530825a46a3de9143158f3b0ce2c9fab98af4a59161ad58bbfdc2f97`。
 * **Sync**: `okf-maintenance` 已同步到来源指纹 `sha256:9526a8dfcbdd26d40523638083e6fa3df3517678b61feda1b0f5a0a43e6fa456`。

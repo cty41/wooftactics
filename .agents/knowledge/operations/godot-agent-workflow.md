@@ -4,7 +4,7 @@ resource: https://github.com/cty41/tactics
 title: Godot agent workflow
 description: Godot 4.7 C# 主线的项目、分层、Editor 生命周期、验证和发布边界。
 tags: [godot, agent, workflow, testing]
-timestamp: "2026-11-19T11:32:34+08:00"
+timestamp: "2026-12-07T13:21:41+08:00"
 status: active
 catalog_scope: godot-agent-workflow
 repo_paths:
@@ -21,7 +21,7 @@ repo_paths:
   - Tools/godot/Build-GodotWindows.ps1
   - Tools/migration/manifest/godot-tooling.json
 verified_revision: d092a955
-source_fingerprint: sha256:9f47aa598dd68bbb472be63b57d56f8c833085ce2bfe314ea74ccc868c86c531
+source_fingerprint: sha256:6ab25ab922e4230047bc6747c5e626246781ffeabc74ed6a3f6049ad9bcc6dd0
 ---
 
 # Current State

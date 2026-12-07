@@ -4,6 +4,8 @@
 
 `.agents/knowledge/` 是 Tactics 的独立 Open Knowledge Format v0.1 bundle。它负责跨系统导航、当前状态综合和关系表达，不复制或替代设计、计划、代码、Godot Resource 和测试。
 
+本文件是全局 `knowledge-maintenance` 技能的项目 overlay：通用方法（渐进查询、影响检测、superseded/archived、anti-patterns、checklist）见全局技能；工具链与命令、frontmatter 契约、scope 词汇和禁止事项以本文件为准。
+
 ## 权威顺序
 
 | 问题类型 | 首要真相源 | OKF 的作用 |
@@ -86,6 +88,11 @@ Agent 修改代码、Godot Resource、设计、计划、规则或工具后：
 5. 运行 bundle 校验和 OKF 单元测试。
 
 `sync` 只自动更新时间、来源指纹和根日志，不替代 Agent 对正文语义的核对。未映射的受监控路径必须加入已有 scope、建立新概念，或经核对后加入明确的忽略规则。第 1、4、5 步（report → sync --write → validate）的机械段可按 `.agents/rules/subagent-handback.md` 已验证派发配方拆给子代理；第 2、3 步的变更甄别与正文落笔仍由主循环完成。
+
+### Scope 归属
+
+- 文档治理与 `brainstorm.md` 的改动进入 `project-documentation`。
+- 只有经仓库证据确认的未实施项才进入 `project-known-gaps`。
 
 ### Supersede
 

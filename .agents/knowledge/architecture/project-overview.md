@@ -4,7 +4,7 @@ resource: https://github.com/cty41/tactics
 title: Tactics Project Overview
 description: Tactics 的 Godot 产品主线、纯 .NET 分层、运行时和主要游戏系统总入口。
 tags: [architecture, godot, agent-first]
-timestamp: "2026-11-19T11:32:35+08:00"
+timestamp: "2026-12-07T13:21:43+08:00"
 status: active
 catalog_scope: project-architecture
 repo_paths:
@@ -19,7 +19,7 @@ repo_paths:
   - godot/export_presets.cfg
   - godot/project.godot
 verified_revision: c56d71ad4ebd
-source_fingerprint: sha256:a90ec2da530825a46a3de9143158f3b0ce2c9fab98af4a59161ad58bbfdc2f97
+source_fingerprint: sha256:6685c2881c18001859e752360be06d738201e0f4f5c0b83f8262073be8c9a325
 ---
 
 # Summary
