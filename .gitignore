@@ -105,3 +105,7 @@ tmp
 # Hermes project plans are intentionally not ignored here.
 # Ignore /.hermes/plans via .git/info/exclude to keep them desktop-visible.
 /.agents/scratch/
+
+# 剧情文档中未纳入版本库的部分。真身在作者私有 vault，用 story-private-sync
+# 技能同步。同一条规则也写在 .git/info/exclude 作本地兜底。
+/.agents/docs/story/private/
