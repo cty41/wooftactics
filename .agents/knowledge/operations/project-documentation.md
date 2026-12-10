@@ -4,7 +4,7 @@ resource: https://github.com/cty41/tactics/tree/main/.agents/docs
 title: Project Documentation
 description: 当前设计、活跃计划、统一缺口与 OKF 综合层的文档生命周期。
 tags: [operations, documentation, plans, knowledge]
-timestamp: "2026-11-19T11:32:33+08:00"
+timestamp: "2026-12-10T10:35:43+08:00"
 status: active
 catalog_scope: project-documentation
 repo_paths:
@@ -12,12 +12,16 @@ repo_paths:
   - .agents/plans
   - .agents/skills/manual-qa-handoff/SKILL.md
 verified_revision: c9ff3a710fd9
-source_fingerprint: sha256:3e7b1581cbe401b31909b60ea76581efbbcbdea70a6d477eecdf49b17e4bb3a1
+source_fingerprint: sha256:9d40d30c3f9aaf8b958af9b9a54061f228d039fc8c7751d6232fddb92c2e2321
 ---
 
 # Current State
 
 `.agents/docs/` 主要保存当前设计与使用指南；同一主题优先维护一份权威文档。`brainstorm.md` 是唯一的临时灵感收集箱，不属于设计真相源或实施承诺。想法成熟后迁入主题设计、[项目已知缺口](../plans/project-known-gaps.md)或正式计划。需要展开讨论的方向可写成 `.agents/docs/YYYY-MM-DD-brainstorm-<主题>.md` 深化草稿：草稿同样不是真相源，`brainstorm.md` 只保留摘要和链接。`.agents/compose/spec/` 保存已交付的 Agent 工作流规格和 Journey log；它不是玩法设计，交付后保留，不纳入 OKF 监控范围。
+
+`.agents/docs/story/` 是剧情文档区，与其余玩法 / 美术 / 工具链 / 验收账本文档分开，当前有两个故事。`jin-northern-expedition/`（东晋北伐，活跃）按 `sources/`（史料）· `design/`（设计定案）· `characters/`（人物）· `open-questions.md`（待定）· `archive/`（冻结快照）分层，入口是 `README.md`；史料与创作判断物理隔离，「待定 / TODO」集中登记、「查不到」留在原史料文件只留指针。`brothers-journey/`（兄弟远行，架空找药）是搁置故事，与东晋主线零内容重叠。剧情文档不含 `gameplay-contract` 围栏块，因此不进入玩法合同门禁；`Tools/godot/lib/verify_runner.py` 硬编码的 `--docs .agents/docs` 虽递归子目录，但不受影响。
+
+`.agents/docs/story/private/` 存放未纳入版本库的剧情文档。整个目录由 `.git/info/exclude` 排除，**纯本地、不进版本库、不 push**；真身在作者的私有 vault，换机器 clone 不会带过来，需用 `story-private-sync` 技能回填。引用这些文件的链接与指针表都已改指 `private/`；具体文件清单与排除原因由作者掌握，不在仓库记录。
 
 端到端指南 `.agents/docs/gameplay-design-to-development-workflow.md` 说明需求收束、玩法合同、可替换 Provider、受控 Draft、确定性编译、typed authoring、自动测试与人工验收。模型只生成带证据的候选；设计合同、代码、Resource 和测试继续承担权威，外接 LLM 不替代 Codex/开发者判断。
 

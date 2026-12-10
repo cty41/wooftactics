@@ -24,7 +24,7 @@
 
 ### 1. 胜利条件
 
-世界圣经 [2026-11-27-world-bible.md](2026-11-27-world-bible.md) 第 697 行有「分辨与调解优先于斩杀」，但写在**参照气质**里，不是规则。
+世界圣经 [magic-ecology.md](story/jin-northern-expedition/design/magic-ecology.md) 第 21 行有「分辨与调解优先于斩杀」，但写在**参照气质**里，不是规则。
 
 若这条要成为规则，战斗就不能只有「全灭敌人」一种赢法。怎么落地未定。
 

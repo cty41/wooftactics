@@ -1,5 +1,11 @@
 # Tactics Knowledge Update Log
 
+## 2026-12-10
+* **Sync**: `project-documentation` 已同步到来源指纹 `sha256:9d40d30c3f9aaf8b958af9b9a54061f228d039fc8c7751d6232fddb92c2e2321`。
+* **Update**: 剧情文档从 `.agents/docs/` 平铺区独立到 `.agents/docs/story/`：945 行单文件世界圣经按「史料 / 设计 / 人物 / 待定」拆成 16 个可一次读完的小文件（最大 7.8k 字符），「东晋北伐」与「兄弟远行」两个故事分家，交接文档原样归档。拆分逐字搬运，未改动任何史料正文；`brainstorm.md` 未触碰。
+* **Update**: 结局三个形状降级为讨论稿。形状甲与乙都假设「主角作为洛阳的汉人小吏」随苻晖七万入长安，而 2026-12-08 已定案 365 之后主角是游击队，中间缺一个「放下刀」的时点（未定）。
+* **Update**: 4 份未纳入版本库的剧情文档迁到 `.agents/docs/story/private/`，整个目录由 `.git/info/exclude` 排除，不进版本库；真身在作者的私有 vault，新增 `story-private-sync` 技能做双向同步。
+
 ## 2026-12-07
 * **Sync**: `project-architecture` 已同步到来源指纹 `sha256:6685c2881c18001859e752360be06d738201e0f4f5c0b83f8262073be8c9a325`。
 * **Sync**: `okf-maintenance` 已同步到来源指纹 `sha256:2a8edfe36f5592b1cc042d15a58cecaeb066fa17cf63a91c713259d4e602e6a4`。
