@@ -118,9 +118,9 @@ pwsh -NoProfile -File .\Tools\godot\Build-GodotWindows.ps1 `
 
 ## 共享 Agent 技能
 
-通用 Agent 工作流技能（`grill-me`/`grilling`、`brainstorming`、`make-dev-plan`、`plan-mode-plan-writer`、`project-doc-organization`、`skill-writing` 等）从公开仓 [`cty41/skills`](https://github.com/cty41/skills) 安装到用户级 `~/.agents/skills`（`git clone git@github.com:cty41/skills.git` 后运行该 checkout 的 `scripts/install-user.ps1`；macOS/Linux 在 pwsh 下运行同一脚本）。它们不随本仓库 vendored；更新方式为 `git -C <skills-checkout> pull` 后重跑安装脚本。
+通用 Agent 工作流技能（`grill-me`/`grilling`、`brainstorming`、`plan-plain`、`make-dev-plan`、`plan-mode-plan-writer`、`project-doc-organization`、`skill-writing` 等）从公开仓 [`cty41/jarvis`](https://github.com/cty41/jarvis) 安装到用户级 `~/.agents/skills`（`git clone git@github.com:cty41/jarvis.git` 后运行该 checkout 的 `scripts/install-user.ps1`；macOS/Linux 在 pwsh 下运行同一脚本）。它们不随本仓库 vendored；更新方式为 `git -C <skills-checkout> pull` 后重跑安装脚本。
 
-本仓库 `.agents/skills/` 只保留项目专属技能（`godot-*`、`gameplay-*`、`artworks-prompt-library`、`pure-run-artwork-pipeline`）与 `knowledge-maintenance`（完整 `Tools/okf`）、`manual-qa-handoff`（被 `Tools/agent-policy` 硬引用）两个有意特化；项目本地技能优先于全局安装。详细契约见 [AGENTS.md](AGENTS.md) 的「共享 Agent 技能」章节。
+本仓库 `.agents/skills/` 只保留项目专属技能（`godot-*`、`gameplay-*`、`artworks-prompt-library`、`pure-run-artwork-pipeline`）与 `manual-qa-handoff`（被 `Tools/agent-policy` 硬引用）一个有意特化；`knowledge-maintenance` 用全局通用版加 `.agents/rules/knowledge-maintenance.md` overlay；项目本地技能优先于全局安装。详细契约见 [AGENTS.md](AGENTS.md) 的「共享 Agent 技能」章节。
 
 ## 项目历史与协作
 

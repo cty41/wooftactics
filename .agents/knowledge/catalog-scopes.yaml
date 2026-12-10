@@ -77,7 +77,6 @@ scopes:
     paths:
       - AGENTS.md
       - .agents/rules/knowledge-maintenance.md
-      - .agents/skills/knowledge-maintenance
       - Tools/okf
 
   project-known-gaps:

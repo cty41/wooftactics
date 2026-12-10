@@ -118,9 +118,9 @@ Output goes to `Build/Godot/Windows-Debug` and `Build/Godot/Windows-Release`. Th
 
 ## Shared Agent Skills
 
-Generic agent workflow skills (`grill-me`/`grilling`, `brainstorming`, `make-dev-plan`, `plan-mode-plan-writer`, `project-doc-organization`, `skill-writing`, and others) are installed user-globally at `~/.agents/skills` from the public [`cty41/skills`](https://github.com/cty41/skills) repository (`git clone git@github.com:cty41/skills.git`, then run `scripts/install-user.ps1` in that checkout; macOS/Linux run the same script under pwsh). They are not vendored here; update by running `git -C <skills-checkout> pull` and re-running the installer.
+Generic agent workflow skills (`grill-me`/`grilling`, `brainstorming`, `plan-plain`, `make-dev-plan`, `plan-mode-plan-writer`, `project-doc-organization`, `skill-writing`, and others) are installed user-globally at `~/.agents/skills` from the public [`cty41/jarvis`](https://github.com/cty41/jarvis) repository (`git clone git@github.com:cty41/jarvis.git`, then run `scripts/install-user.ps1` in that checkout; macOS/Linux run the same script under pwsh). They are not vendored here; update by running `git -C <skills-checkout> pull` and re-running the installer.
 
-This repository's `.agents/skills/` keeps only project-specific skills (`godot-*`, `gameplay-*`, `artworks-prompt-library`, `pure-run-artwork-pipeline`) plus two intentional specializations — `knowledge-maintenance` (full `Tools/okf`) and `manual-qa-handoff` (hard-referenced by `Tools/agent-policy`). Project-local skills take precedence over the global install. See the "Shared agent skills" section in [AGENTS.md](AGENTS.md) for the full contract.
+This repository's `.agents/skills/` keeps only project-specific skills (`godot-*`, `gameplay-*`, `artworks-prompt-library`, `pure-run-artwork-pipeline`) plus one intentional specialization — `manual-qa-handoff` (hard-referenced by `Tools/agent-policy`). `knowledge-maintenance` uses the global generic skill with `.agents/rules/knowledge-maintenance.md` as the project overlay. Project-local skills take precedence over the global install. See the "Shared agent skills" section in [AGENTS.md](AGENTS.md) for the full contract.
 
 ## Project history and collaboration
 
